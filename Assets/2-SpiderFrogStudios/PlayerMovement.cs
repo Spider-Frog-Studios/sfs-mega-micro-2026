@@ -6,7 +6,6 @@ namespace SpiderFrogStudios
     {
         [SerializeField] private float moveSpeed;
         private Vector2 movementInput;
-        [SerializeField] private float viewportPadding = 0.08f;
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         void Start()
         {

@@ -1,3 +1,4 @@
+using SpiderFrogStudios;
 using UnityEngine;
 
 public class GrabCheese : MonoBehaviour
@@ -17,8 +18,10 @@ public class GrabCheese : MonoBehaviour
             if (cheese != null)
             {
                 Destroy(cheese);
+                GetComponent<Animator>().SetBool("gameWon", true);
                 Managers.MinigamesManager.DeclareCurrentMinigameWon();
-                Managers.MinigamesManager.EndCurrentMinigame(1f);
+                Managers.MinigamesManager.EndCurrentMinigame(3f);
+                GameSetup.isMinigameWon = true;
             }
         }
     }
