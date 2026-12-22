@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   sceneName: 2-CaptureTheCheese
   gameTime: 15000
-  instruction: Capture
+  instruction: Capture The Cheese
   title: Capture The Cheese
   creditsText: 'Erik - Design
 
@@ -23,7 +23,8 @@ MonoBehaviour:
     Sneha - Art
 
     frogwizard
-    - Music
+    - Music/SFX
+
 
     <link=https://discord.gg/rREcZd72Az><color=#8888ff><u>EGaDS!</u></color></link>'
-  minigameScreenshot: {fileID: 0}
+  minigameScreenshot: {fileID: 21300000, guid: 538a4a90684377a4c9d062983272c448, type: 3}
