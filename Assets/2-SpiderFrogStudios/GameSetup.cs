@@ -32,6 +32,7 @@ namespace SpiderFrogStudios
             if (isMinigameWon)
             {
                 minigameWinSource.Play();
+                worriedAudioSource.Stop();
                 isMinigameWon = false;
             }
         }
