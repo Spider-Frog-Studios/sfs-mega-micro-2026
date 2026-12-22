@@ -1,44 +1,47 @@
 using SpiderFrogStudios;
 using UnityEngine;
 
-public class GrabCheese : MonoBehaviour
+namespace SpiderFrogStudios
 {
-    [SerializeField] private GameObject cheese;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public class GrabCheese : MonoBehaviour
     {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        if (Input.GetKeyDown(KeyCode.Space))
+        [SerializeField] private GameObject cheese;
+        // Start is called once before the first execution of Update after the MonoBehaviour is created
+        void Start()
         {
-            if (cheese != null)
+
+        }
+
+        // Update is called once per frame
+        void Update()
+        {
+            if (Input.GetKeyDown(KeyCode.Space))
             {
-                Destroy(cheese);
-                GetComponent<Animator>().SetBool("gameWon", true);
-                Managers.MinigamesManager.DeclareCurrentMinigameWon();
-                Managers.MinigamesManager.EndCurrentMinigame(3f);
-                GameSetup.isMinigameWon = true;
+                if (cheese != null)
+                {
+                    Destroy(cheese);
+                    GetComponent<Animator>().SetBool("gameWon", true);
+                    Managers.MinigamesManager.DeclareCurrentMinigameWon();
+                    Managers.MinigamesManager.EndCurrentMinigame(3f);
+                    GameSetup.isMinigameWon = true;
+                }
             }
         }
-    }
 
-    private void OnTriggerEnter2D(Collider2D collision)
-    {
-        if (collision.gameObject.CompareTag("Object 1"))
+        private void OnTriggerEnter2D(Collider2D collision)
         {
-            cheese = collision.gameObject;
+            if (collision.gameObject.CompareTag("Object 1"))
+            {
+                cheese = collision.gameObject;
+            }
         }
-    }
 
-    private void OnTriggerExit2D(Collider2D collision)
-    {
-        if (collision.gameObject.CompareTag("Object 1"))
+        private void OnTriggerExit2D(Collider2D collision)
         {
-            cheese = null;
+            if (collision.gameObject.CompareTag("Object 1"))
+            {
+                cheese = null;
+            }
         }
     }
 }
