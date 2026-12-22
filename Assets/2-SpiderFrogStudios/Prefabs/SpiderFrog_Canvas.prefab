@@ -192,4 +192,5 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpiderFrogStudios.GameSetup
   minigameMusicClip: {fileID: 8300000, guid: 01f4eb9dc76994748877b319f75df438, type: 3}
+  WorriedAudioClip: {fileID: 8300000, guid: c79979a70307e9c45b61f1e16312bbb0, type: 3}
   minigameWinClip: {fileID: 8300000, guid: d6a637c27a31cb744bede6e22dcd7ae0, type: 3}

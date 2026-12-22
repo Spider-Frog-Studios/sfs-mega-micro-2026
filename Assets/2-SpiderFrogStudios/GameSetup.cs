@@ -6,6 +6,8 @@ namespace SpiderFrogStudios
     {
         [SerializeField] AudioClip minigameMusicClip;
         private AudioSource minigameMusicSource;
+        [SerializeField] AudioClip WorriedAudioClip;
+        private AudioSource worriedAudioSource;
         [SerializeField] AudioClip minigameWinClip;
         private AudioSource minigameWinSource;
         public static bool isMinigameWon = false;
@@ -16,6 +18,10 @@ namespace SpiderFrogStudios
             minigameMusicSource.clip = minigameMusicClip;
             minigameMusicSource.loop = true;
             minigameMusicSource.Play();
+            worriedAudioSource = Managers.AudioManager.CreateAudioSource();
+            worriedAudioSource.clip = WorriedAudioClip;
+            worriedAudioSource.loop = true;
+            worriedAudioSource.Play();
             minigameWinSource = Managers.AudioManager.CreateAudioSource();
             minigameWinSource.clip = minigameWinClip;
         }
